@@ -12,6 +12,11 @@
 </div>
 
 
+<!-- ==================== Tagline ==================== -->
+
+<div align="center">
+
+### A command-line tool that inspects a messy CSV file, counts the missing values, removes duplicate rows and cleans the data in three different ways, saving the result as a new file.
 
 
 
