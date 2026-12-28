@@ -4,6 +4,31 @@
 
 
 
+<!-- ==================== ANIMATED BANNER ==================== -->
+
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:0f2027,100:2c5364&height=160&section=header&text=CSV%20Cleaner%20Tool&fontSize=44&fontColor=FFB800&animation=scaleIn&fontAlignY=42&desc=Python%20%7C%20Pandas%20%7C%20Data%20Cleaning&descSize=18&descAlignY=68" width="100%"/>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # 🧹 CSV Cleaner Tool
 
 A Python tool to inspect and clean messy CSV files — check for missing values, remove duplicate rows, and fill or drop missing data, with results saved back to a new CSV.
