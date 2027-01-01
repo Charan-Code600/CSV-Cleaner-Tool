@@ -44,7 +44,11 @@
 
 
 
+<!-- ==================== Badges ==================== -->
 
+<div align="center">
+
+# $\textsf{\color{#FFB800}{Badges}}$
 
 
 
